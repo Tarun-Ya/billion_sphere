@@ -7,6 +7,7 @@
 
 import Foundation
 
+@available(iOS 16, *)
 struct LoginSignupValidations {
     
     //MARK: - SignUp
@@ -120,6 +121,7 @@ public struct SendMergeOtpRequest: Codable {
     let countryCode             : String
     let phoneNumber             : String
 }
+@available(iOS 16, *)
 public struct checkLoginRequest: Codable {
     let loginType       : Int
     let email           : String
@@ -173,6 +175,7 @@ struct SocialLoginModel:Codable{
     var mobileNumber  : String?     = nil
 }
 
+@available(iOS 16, *)
 public struct SocialLoginRequest: Codable {
     let socialId     : String
     var authProvider : loginType?  = nil

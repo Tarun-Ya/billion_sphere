@@ -9,6 +9,7 @@ import SwiftUI
 import PhotosUI
 import UIKit
 import UniformTypeIdentifiers
+import Combine
 
 final class MediaPickerManager: ObservableObject {
     static let shared = MediaPickerManager()

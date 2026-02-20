@@ -6,9 +6,10 @@
 //
 
 import Combine
-import SwiftUICore
+import SwiftUI
 import SwiftUI
 
+@available(iOS 16, *)
 class CommonAPIViewModel: ObservableObject {
     
     private var subscriptions           = Set<AnyCancellable>()
@@ -24,16 +25,20 @@ class CommonAPIViewModel: ObservableObject {
     }
     
     func getCategories() {
-        apiReference.getApi(endPoint: APIEndpoint.getCategories, token: defaultAuthKey, responseType: getCategoriesResponse.self)
-            .sink { [unowned self] completion in
-                if case let .failure(error) = completion {
-                    self.handleError(error,endPoint: APIEndpoint.getCategories)
+        if #available(iOS 16, *) {
+            apiReference.getApi(endPoint: APIEndpoint.getCategories, token: defaultAuthKey, responseType: getCategoriesResponse.self)
+                .sink { [unowned self] completion in
+                    if case let .failure(error) = completion {
+                        self.handleError(error,endPoint: APIEndpoint.getCategories)
+                    }
                 }
+            receiveValue: { response in
+                PrintLogger.modelLog(response, type: .response, isInput: false)
             }
-        receiveValue: { response in
-            PrintLogger.modelLog(response, type: .response, isInput: false)
+            .store(in: &self.subscriptions)
+        } else {
+            // Fallback on earlier versions
         }
-        .store(in: &self.subscriptions)
     }
     
     func getCurrencies() {

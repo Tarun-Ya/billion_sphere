@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3285E7F92F48517B008C2388 /* SVGView in Frameworks */ = {isa = PBXBuildFile; productRef = 3285E7F82F48517B008C2388 /* SVGView */; };
+		3285E7FC2F4851AF008C2388 /* SDWebImageSVGCoder in Frameworks */ = {isa = PBXBuildFile; productRef = 3285E7FB2F4851AF008C2388 /* SDWebImageSVGCoder */; };
+		3285E7FF2F4851D3008C2388 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 3285E7FE2F4851D3008C2388 /* SDWebImageSwiftUI */; };
+		3285E8022F4852D5008C2388 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 3285E8012F4852D5008C2388 /* Lottie */; };
+		3285E8052F48544E008C2388 /* RiveRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = 3285E8042F48544E008C2388 /* RiveRuntime */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		32727D872F48181C00821E2C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +60,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3285E8052F48544E008C2388 /* RiveRuntime in Frameworks */,
+				3285E7FF2F4851D3008C2388 /* SDWebImageSwiftUI in Frameworks */,
+				3285E7F92F48517B008C2388 /* SVGView in Frameworks */,
+				3285E7FC2F4851AF008C2388 /* SDWebImageSVGCoder in Frameworks */,
+				3285E8022F4852D5008C2388 /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +125,11 @@
 			);
 			name = EightBillionShpere;
 			packageProductDependencies = (
+				3285E7F82F48517B008C2388 /* SVGView */,
+				3285E7FB2F4851AF008C2388 /* SDWebImageSVGCoder */,
+				3285E7FE2F4851D3008C2388 /* SDWebImageSwiftUI */,
+				3285E8012F4852D5008C2388 /* Lottie */,
+				3285E8042F48544E008C2388 /* RiveRuntime */,
 			);
 			productName = EightBillionShpere;
 			productReference = 32727D792F48181B00821E2C /* EightBillionShpere.app */;
@@ -192,9 +210,17 @@
 			knownRegions = (
 				en,
 				Base,
+				ar,
 			);
 			mainGroup = 32727D702F48181B00821E2C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3285E7F72F48517B008C2388 /* XCRemoteSwiftPackageReference "SVGView" */,
+				3285E7FA2F4851AF008C2388 /* XCRemoteSwiftPackageReference "SDWebImageSVGCoder" */,
+				3285E7FD2F4851D3008C2388 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+				3285E8002F4852D5008C2388 /* XCRemoteSwiftPackageReference "lottie-spm" */,
+				3285E8032F48544E008C2388 /* XCRemoteSwiftPackageReference "rive-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 32727D7A2F48181B00821E2C /* Products */;
 			projectDirPath = "";
@@ -403,8 +429,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -413,12 +439,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.dharmaveerpaul.EightBillionShpere;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -435,8 +465,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -445,12 +475,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.dharmaveerpaul.EightBillionShpere;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -578,6 +612,77 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3285E7F72F48517B008C2388 /* XCRemoteSwiftPackageReference "SVGView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/exyte/SVGView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.6;
+			};
+		};
+		3285E7FA2F4851AF008C2388 /* XCRemoteSwiftPackageReference "SDWebImageSVGCoder" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSVGCoder.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.0;
+			};
+		};
+		3285E7FD2F4851D3008C2388 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+		3285E8002F4852D5008C2388 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.0;
+			};
+		};
+		3285E8032F48544E008C2388 /* XCRemoteSwiftPackageReference "rive-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/rive-app/rive-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.15.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3285E7F82F48517B008C2388 /* SVGView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3285E7F72F48517B008C2388 /* XCRemoteSwiftPackageReference "SVGView" */;
+			productName = SVGView;
+		};
+		3285E7FB2F4851AF008C2388 /* SDWebImageSVGCoder */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3285E7FA2F4851AF008C2388 /* XCRemoteSwiftPackageReference "SDWebImageSVGCoder" */;
+			productName = SDWebImageSVGCoder;
+		};
+		3285E7FE2F4851D3008C2388 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3285E7FD2F4851D3008C2388 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+		3285E8012F4852D5008C2388 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3285E8002F4852D5008C2388 /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
+		};
+		3285E8042F48544E008C2388 /* RiveRuntime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3285E8032F48544E008C2388 /* XCRemoteSwiftPackageReference "rive-ios" */;
+			productName = RiveRuntime;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 32727D712F48181B00821E2C /* Project object */;
 }

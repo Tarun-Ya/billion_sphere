@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 16, *)
 struct BottomSheetView: View {
     
     //MARK: - Properties

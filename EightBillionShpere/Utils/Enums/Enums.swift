@@ -14,7 +14,7 @@ enum NavigationRoute: Hashable{
     case forgotPassword
     case verifyOtp(contactInfo: String,contactType: Int)
     case resetPassword(contactInfo: String)
-    case approval(statusType: ApprovalStatusType)
+//    case approval(statusType: ApprovalStatusType)
     case customBottomBar
 //    case profile
 //    case resetPassword(username:String? = "")

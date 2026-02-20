@@ -8,6 +8,7 @@
 import SwiftUI
 import SDWebImageSwiftUI
 
+@available(iOS 16, *)
 struct PhoneNumberField: View {
     
     //MMARK: - Properties

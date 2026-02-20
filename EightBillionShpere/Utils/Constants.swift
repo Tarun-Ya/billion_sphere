@@ -6,7 +6,9 @@
 //
 
 import SwiftUI
+import Combine
 
+@available(iOS 16, *)
 struct Constants{
     static let shared = Constants()
     private init() {}
@@ -173,13 +175,21 @@ class AppState: ObservableObject {
         let defaults = UserDefaults.standard
         let dictionary = defaults.dictionaryRepresentation()
         dictionary.keys.forEach { key in
-            if key == Constants.deviceToken || key ==  Bundle.main.bundleIdentifier ?? AppInfo.bundleId {
+            if #available(iOS 16, *) {
+                if key == Constants.deviceToken || key ==  Bundle.main.bundleIdentifier ?? AppInfo.bundleId {
+                } else {
+                    defaults.removeObject(forKey: key)
+                }
             } else {
-                defaults.removeObject(forKey: key)
+                // Fallback on earlier versions
             }
         }
         KeychainHelper().deleteAllKeychainItems()
-        Constants.resetDefaults()
+        if #available(iOS 16, *) {
+            Constants.resetDefaults()
+        } else {
+            // Fallback on earlier versions
+        }
         UserDefaults.standard.removeObject(forKey: key)
     }
 }

@@ -1,6 +1,6 @@
 import Foundation
 import Network
-import SwiftUICore
+import SwiftUI
 import Combine
 import UIKit
 
@@ -43,6 +43,7 @@ class NetworkRequest {
     }
     
     //MARK: - API's
+    @available(iOS 16, *)
     func regenerateAccessAPI() -> Future<Void, APIError> {
         return Future<Void, APIError> { promise in
             self.getApi(endPoint    : .regenerateAccessToken,
@@ -62,6 +63,7 @@ class NetworkRequest {
         }
     }
     
+    @available(iOS 16, *)
     func getApi<T: Decodable>(
         endPoint    : APIEndpoint,
         token       : String,
@@ -94,6 +96,7 @@ class NetworkRequest {
             .eraseToAnyPublisher()
     }
     
+    @available(iOS 16, *)
     func postApi<T: Decodable, U : Encodable>(
         endPoint    : APIEndpoint,
         method      : HTTPMethod,
@@ -127,6 +130,7 @@ class NetworkRequest {
             .eraseToAnyPublisher()
     }
     
+    @available(iOS 16, *)
     func postMultipartApi<T: Decodable, U : Encodable>(
         endPoint    : APIEndpoint,
         method      : HTTPMethod,
@@ -160,6 +164,7 @@ class NetworkRequest {
             .eraseToAnyPublisher()
     }
     
+    @available(iOS 16, *)
     func postMultipartApiDoc<T: Decodable>(
         endPoint    : APIEndpoint,
         method      : HTTPMethod,

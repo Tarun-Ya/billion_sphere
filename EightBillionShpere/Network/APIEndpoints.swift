@@ -94,6 +94,7 @@ enum APIEndpoint: String {
     case getCategories                  = "/getCategories"
 }
 
+@available(iOS 16, *)
 var authKey: String {
     get {
         return "Bearer \(KeychainHelper.read(account: Constants.authKey) ?? "")"

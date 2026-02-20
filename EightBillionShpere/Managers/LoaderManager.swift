@@ -8,6 +8,7 @@
 import SwiftUI
 import Lottie
 import RiveRuntime
+import Combine
 
 
 struct LottieView: UIViewRepresentable {
