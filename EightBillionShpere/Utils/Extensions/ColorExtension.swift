@@ -9,7 +9,18 @@ import Foundation
 import SwiftUI
 
 extension Color {
-    static let darkNavyBlue         = Color(hex: "#091126")
+    static let createAccountLightBlue         = Color(hex: "#6796FC")
+    static let createAccountDarkBlue         = Color(hex: "#1C57F1")
+    static let createAccountLightBlueBorder1         = Color(hex: "#81B0F6")
+    static let createAccountLightBlueBorder2         = Color(hex: "#265BE5")
+    static let createAccountLightBlueBorder3         = Color(hex: "#1D61FF")
+    static let loginBlueColor                        = Color(hex: "#3366F3")
+    static let alreadyHaveAnCoountColor              = Color(hex: "#58697D")
+    static let nextButtonColor1 = Color(hex: "#9C3FE4")
+    static let nextButtonColor2 = Color(hex: "#C65647")
+    static let congratulationsColor = Color(hex: "#2A2960")
+    static let continueBtnColor1 = Color(hex: "#9B3EDF")
+    static let continueBtnColor2 = Color(hex: "#9A027E")
     static let lightNavyBlue  = Color(hex: "#1D409A")
     static let textColor = Color(hex: "#EEEEEE")
     static let lightDarkBlue = Color(hex: "#02B4DB")

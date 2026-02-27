@@ -83,7 +83,7 @@ final class AppIntentRouter: ObservableObject {
     static let shared = AppIntentRouter()
     private init() {}
 
-    @Published var navigatingRoute: NavigationRoute? = nil
+    @Published var navigatingRoute: NavigationRoute = .splash
 }
 
 extension AppIntentRouter {

@@ -9,15 +9,15 @@ enum Tab {
     case home, subscriptions, addSubscription, smartAI, profile
 }
 
-enum NavigationRoute: Hashable{
+enum NavigationRoute {
+    case splash
+    case onboarding
     case login
-    case forgotPassword
-    case verifyOtp(contactInfo: String,contactType: Int)
-    case resetPassword(contactInfo: String)
-//    case approval(statusType: ApprovalStatusType)
-    case customBottomBar
-//    case profile
-//    case resetPassword(username:String? = "")
+    case signUp
+    case createPasswordView
+    case forgotPasword
+    case otpView
+    case successView
 }
 
 enum FocusPin {

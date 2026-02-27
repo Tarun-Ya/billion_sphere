@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct EightBillionShpereApp: App {
+    @StateObject var router = AppIntentRouter.shared
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(router)
         }
     }
 }
